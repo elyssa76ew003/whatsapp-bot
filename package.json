@@ -1,13 +1,13 @@
 {
-  "name": "whatsapp-gemini-proxy",
+  "name": "whatsapp-gemini-railway",
   "version": "1.0.0",
+  "description": "WhatsApp bot with Gemini AI for Railway",
+  "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.21.0",
     "@whiskeysockets/baileys": "^6.7.17",
-    "https-proxy-agent": "^7.0.2",
-    "node-cache": "^5.1.2"
+    "@google/generative-ai": "^0.21.0"
   }
 }
