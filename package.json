@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-gemini-proxy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@whiskeysockets/baileys": "^6.7.17",
+    "https-proxy-agent": "^7.0.2",
+    "node-cache": "^5.1.2"
+  }
+}
